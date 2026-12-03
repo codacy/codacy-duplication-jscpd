@@ -39,6 +39,8 @@ object Jscpd extends DuplicationTool {
             minTokens ::
             "--max-size" ::
             "150kb" ::
+            "--workers" ::
+            "1" ::
             "--skip-comments" ::
             "--ignore-pattern" ::
             "import.*" ::
